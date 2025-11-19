@@ -1,0 +1,14 @@
+/* Class Binding example */
+.special {
+  color: red;
+  font-weight: bold;
+}
+
+/* Basic page styling */
+h2 {
+  margin-top: 20px;
+}
+
+p {
+  margin-bottom: 15px;
+}
